@@ -8,7 +8,7 @@ This page shows the features of NextSpace OS
 
 - Built on CentOS 7
 - Uses NextSpace v0.85
-- Features additional apps including GIMP, Firefox, Emacs, Dia, and MPV
+- Features additional apps including GIMP, Firefox, Emacs, Dia, VirtualBox, Transmission and MPV
 - A nice looking login panel
 - X11 Apps and zsh
 
