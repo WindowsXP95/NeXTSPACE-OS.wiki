@@ -1,5 +1,5 @@
-![](https://github.com/WindowsXP95/NeXTSPACE-Live/blob/master/wiki-res/home.tiff.gif)
+![](https://github.com/WindowsXP95/NeXTSPACE-OS/raw/master/wiki-res/icons/user-home.png)
 
-Welcome to the NeXTSPACE-Live wiki!!
+## Welcome to the NeXTSPACE OS wiki!!
 
-This page is under beta
+To find a page, just head to the sidebar for a topic to choose
