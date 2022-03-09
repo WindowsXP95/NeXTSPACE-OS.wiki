@@ -10,7 +10,7 @@ This guide will cover Linux and macOS (and possibly other *nix OSes).
 
 Requirements
 - Docker desktop
-- Qemu (x86-64 version) 
+- QEMU (x86-64 version) 
 
 Warning: You MUST have Docker Desktop running before you begin to build. Otherwise you'll receive an error.
 
@@ -19,7 +19,7 @@ Once you decide on the release you want to build, go ahead and right click and s
 
 After your done, you can run the iso in QEMU (Recommended) by entering the following command:
 
-qemu-system-x86_64 -m 2G -cdrom /home/username/xxxxxxxxxxxxx.iso -accel hvf -cpu host (the "-accel hvf" flag is for acceleration so the vm will run faster)
+qemu-system-x86_64 -m 2G -cdrom /home/username/xxxxxxxxxxxxx.iso -accel hvf -cpu host (the "-accel hvf" flag is for acceleration so the VM will run faster)
 
 Issues with building on macOS:
 
@@ -30,4 +30,8 @@ Issues with building on macOS:
 
 The instructions are almost (with the exception for installing Docker, QEMU, etc...) the same, so I may or may not work on instructions for this OS yet
  
+
+### Installing it on Hardware
+
+Coming soon...
 
