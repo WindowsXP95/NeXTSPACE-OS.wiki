@@ -21,10 +21,6 @@ After your done, you can run the iso in QEMU (Recommended) by entering the follo
 
 qemu-system-x86_64 -m 2G -cdrom /home/username/xxxxxxxxxxxxx.iso -accel hvf -cpu host (the "-accel hvf" flag is for acceleration so the VM will run faster)
 
-Issues with building on macOS:
-
-1. For some reason, the scripts will not build an HFS+ partition (for booting correctly on Macs) for some reason. I'm currently looking into the problem.
-
 
 ### For Linux
 
